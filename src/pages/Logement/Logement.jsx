@@ -1,5 +1,5 @@
 import { useParams } from 'react-router-dom';
-import './_Logement.scss';
+import './Logement.scss';
 
 function Logement() {
   const { id } = useParams();

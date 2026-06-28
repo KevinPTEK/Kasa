@@ -1,1 +1,5 @@
-import './_About.scss';
+const About = () => {
+  return null;
+};
+
+export default About;

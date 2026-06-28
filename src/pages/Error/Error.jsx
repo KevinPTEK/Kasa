@@ -1,1 +1,5 @@
-import './_Error.scss';
+const Error = () => {
+  return null;
+};
+
+export default Error;
