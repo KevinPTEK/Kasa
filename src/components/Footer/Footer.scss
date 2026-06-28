@@ -1,0 +1,20 @@
+@use '../../styles/Variables' as v;
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    background-color: v.$color-primary;
+    padding: 66px 0 22px;
+
+        &__logo-white {
+            height: 42px;
+        }
+
+        &__text {
+            font-size: 24px;
+            color: v.$color-secondary;
+            margin: 0;
+        }
+}

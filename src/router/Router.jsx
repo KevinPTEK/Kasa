@@ -5,7 +5,7 @@ import Logement from '../pages/Logement/Logement';
 import About from '../pages/About/About';
 import Error from '../pages/Error/Error';
 
-function Router() {
+const Router = () => {
   return (
     <BrowserRouter>
       <Routes>
