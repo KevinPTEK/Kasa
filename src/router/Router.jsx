@@ -9,7 +9,7 @@ const Router = () => {
   return (
     <BrowserRouter>
       <Routes>
-        <Route element={<Layout />}>
+          <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
           <Route path="/logement/:id" element={<Logement />} />
           <Route path="/about" element={<About />} />

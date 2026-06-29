@@ -1,5 +1,9 @@
 const Error = () => {
-  return null;
+  return (
+    <div>
+      <p>Erreur</p>
+    </div>
+  );
 };
 
 export default Error;
