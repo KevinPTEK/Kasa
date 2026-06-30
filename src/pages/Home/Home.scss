@@ -1,0 +1,14 @@
+@use '../../styles/Variables' as v;
+
+.home {
+    &__gallery {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 60px;
+        row-gap: 50px;
+        background-color: v.$color-gray;
+        margin: 43px 100px 50px;
+        padding: 50px;
+        border-radius: 25px;
+    }
+}

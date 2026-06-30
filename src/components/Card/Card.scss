@@ -1,0 +1,32 @@
+@use '../../styles/Variables' as v;
+
+.card {
+    position: relative;
+    display: block;
+    height: 340px;
+    border-radius: 10px;
+    overflow: hidden;
+
+    &__img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(0.7);
+        transition: transform 0.3s ease;
+    }
+
+    &:hover &__img {
+        transform: scale(1.02);
+    }
+
+    &__title {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        right: 20px;
+        color: v.$color-secondary;
+        font-weight: 700;
+        font-size: 18px;
+        margin: 0;
+    }
+}

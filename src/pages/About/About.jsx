@@ -3,7 +3,7 @@ import image from '../../assets/image_source_2.jpg';
 
 const About = () => {
   return (
-    <Banner image={image} />
+    <Banner image={image} alt="Paysage de montagne" />
   );
 };
 

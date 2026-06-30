@@ -1,3 +1,5 @@
+@use '../../styles/Variables' as v;
+
 .banner {
     position: relative;
     border-radius: 25px;
@@ -17,7 +19,7 @@
         left: 50%;
         transform: translate(-50%, -50%);
         text-align: center;
-        color: white;
+        color: v.$color-secondary;
         font-size: 48px;
         font-weight: 500;
         width: 100%;
