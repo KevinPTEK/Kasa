@@ -1,0 +1,39 @@
+@use '../../styles/Variables' as v;
+
+.collapse {
+    border-radius: 5px;
+    overflow: hidden;
+
+    &__header {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: v.$color-tertiary;
+        border: none;
+        color: v.$color-secondary;
+        font: inherit;
+        cursor: pointer;
+        padding: 12px 20px;
+    }
+
+    &__title {
+        font-weight: 500;
+    }
+
+    &__arrow {
+        width: 20px;
+        transition: transform 0.3s ease;
+
+        &--open {
+            transform: rotate(180deg);
+        }
+    }
+
+    &__content {
+        background-color: v.$color-gray;
+        color: v.$color-primary;
+        padding: 20px;
+        margin: 0;
+    }
+}
