@@ -28,7 +28,7 @@ const About = () => {
       <Banner image={image} alt="Paysage de montagne" />
       <section className="about__collapses">
         {items.map((item) => (
-          <Collapse key={item.title} title={item.title} content={item.content} />
+          <Collapse key={item.title} title={item.title} content={<p>{item.content}</p>} />
         ))}
       </section>
     </main>

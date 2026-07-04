@@ -20,7 +20,7 @@ const Collapse = ({ title, content }) => {
                 />
             </button>
             {isOpen && (
-                <p className="collapse__content">{content}</p>
+                <div className="collapse__content">{content}</div>
             )}
         </div>
     );
