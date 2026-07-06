@@ -1,29 +1,59 @@
 @use '../../styles/Variables' as v;
+@use '../../styles/Mixin' as *;
 
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 45px 100px 50px;
+    padding: 45px 100px 50px;
 
-        &__logo-red {
-            width: 210px;
+    @include tablet {
+        padding: 30px 40px;
+    }
+
+    @include mobile {
+        padding: 20px;
+    }
+
+    &__logo-red {
+        width: 210px;
+
+        @include tablet {
+            width: 150px;
         }
 
-        &__list {
-            display: flex;
-            gap: 57px;
-            padding: 0;
-            list-style: none;
+        @include mobile {
+            width: 100px;
+        }
+    }
 
-            a {
-                text-decoration: none;
-                color: v.$color-primary;
-            }
+    &__list {
+        display: flex;
+        gap: 57px;
+        padding: 0;
+        list-style: none;
 
-            .active {
-                text-decoration: underline;
+        @include tablet {
+            gap: 30px;
+        }
+
+        @include mobile {
+            gap: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: v.$color-primary;
+
+            @include mobile {
+                text-transform: uppercase;
+                font-size: 12px;
+                font-weight: 600;
             }
         }
+
+        .active {
+            text-decoration: underline;
+        }
+    }
 }
-
