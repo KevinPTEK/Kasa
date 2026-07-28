@@ -12,78 +12,11 @@
         margin: 20px;
     }
 
-    &__carousel {
-        position: relative;
-        height: 415px;
-        border-radius: 25px;
-        overflow: hidden;
+    .carousel {
         margin-bottom: 30px;
 
         @include mobile {
-            height: 200px;
-            border-radius: 15px;
             margin-bottom: 20px;
-        }
-    }
-
-    &__picture {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    &__arrow {
-        position: absolute;
-        top: 50%;
-        background: none;
-        border: none;
-        cursor: pointer;
-        padding: 0;
-
-        img {
-            width: 20px;
-
-            @include mobile {
-                width: 14px;
-            }
-        }
-
-        &--prev {
-            left: 30px;
-
-            @include mobile {
-                left: 15px;
-            }
-
-            img {
-                transform: rotate(-90deg);
-            }
-        }
-
-        &--next {
-            right: 30px;
-
-            @include mobile {
-                right: 15px;
-            }
-
-            img {
-                transform: rotate(90deg);
-            }
-        }
-    }
-
-    &__counter {
-        position: absolute;
-        bottom: 20px;
-        left: 50%;
-        transform: translateX(-50%);
-        color: v.$color-secondary;
-        font-weight: 500;
-
-        @include mobile {
-            font-size: 14px;
-            bottom: 10px;
         }
     }
 
